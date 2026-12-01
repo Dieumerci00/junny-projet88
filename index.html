@@ -1,0 +1,173 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Final Exam – KIKANDI MUHOMBO DIEUMERCI</title>
+
+
+  <!-- Bootstrap 5 + Bootstrap Icons (CDN) -->
+
+
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css" rel="stylesheet">
+  <!-- Google Font -->
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <!-- Your CSS -->
+  <link href="css/style.css" rel="stylesheet">
+</head>
+
+<!-- DESIGN: use class "theme-blue" (Blue Tech) or "theme-green" (Green Nature) -->
+
+
+<body class="theme-black">
+
+  <!-- A. HEADER -->
+  <header class="exam-header text-center">
+    <div class="container position-relative">
+      <h1 class="exam-title">KIKANDI MUHOMBO DIEUMERCI — FINAL EXAM</h1>
+      <div class="exam-meta d-flex flex-column flex-md-row justify-content-center gap-2 gap-md-4">
+        <span><i class="bi bi-card-checklist"></i> Registration Number: 26/BSE/BU/R/0021</span>
+        <span><i class="bi bi-ticket-perforated"></i> Exam Pass No: 26SEM/BU/Exam3126</span>
+      </div>
+    </div>
+  </header>
+
+  <main class="container py-4 py-md-5">
+
+    <!-- B. TWO-COLUMN LAYOUT -->
+
+
+    <div class="row g-4 mb-4">
+
+      <!-- LEFT: PROFILE PHOTO -->
+
+
+      <div class="col-12 col-md-5 col-lg-4">
+        <div class="card exam-card h-100">
+          <div class="card-body text-center">
+            <div class="photo-frame mb-3" id="photoCarousel" tabindex="0" role="group" aria-label="Profile photo. Use the left and right arrow keys or swipe to change image.">
+              <img id="profilePhoto" src="images/photo1.jpg" alt="Profile photo of Kikandi Muhombo Dieumerci">
+            </div>
+            <p class="photo-counter mb-3" id="photoCounter">Photo 1 / 2</p>
+            <div class="d-grid gap-2 d-sm-flex justify-content-center">
+              <button type="button" id="prevBtn" class="btn btn-outline-accent flex-fill">
+                <i class="bi bi-chevron-left"></i> Previous Image
+              </button>
+              <button type="button" id="nextBtn" class="btn btn-accent flex-fill">
+                Next Image <i class="bi bi-chevron-right"></i>
+              </button>
+            </div>
+            <button type="button" id="autoplayBtn" class="autoplay-btn mt-3" aria-pressed="false">
+              <i class="bi bi-pause-fill"></i> Pause slideshow
+            </button>
+          </div>
+        </div>
+      </div>
+
+      <!-- RIGHT: PERSONAL DETAILS -->
+
+      
+      <div class="col-12 col-md-7 col-lg-8">
+        <div class="card exam-card h-100">
+          <div class="card-body">
+            <h2 class="card-title-custom">YOUR DETAILS</h2>
+            <ul class="details-list list-unstyled mb-0">
+              <li>
+                <span class="icon-box"><i class="bi bi-person-fill"></i></span>
+                <div><small>Name</small><strong>KIKANDI MUHOMBO DIEUMERCI</strong></div>
+              </li>
+              <li>
+                <span class="icon-box"><i class="bi bi-person-vcard-fill"></i></span>
+                <div>
+                  <small>Registration No</small>
+                  <span class="copy-row">
+                    <strong>26/BSE/BU/R/0021</strong>
+                    <button type="button" class="copy-btn" data-copy-value="26/BSE/BU/R/0021" aria-label="Copy registration number" title="Copy registration number">
+                      <i class="bi bi-clipboard"></i>
+                    </button>
+                  </span>
+                  <span class="copy-feedback" aria-live="polite"></span>
+                </div>
+              </li>
+              <li>
+                <span class="icon-box"><i class="bi bi-ticket-perforated-fill"></i></span>
+                <div>
+                  <small>Exam Pass No</small>
+                  <span class="copy-row">
+                    <strong>26SEM/BU/Exam3126</strong>
+                    <button type="button" class="copy-btn" data-copy-value="26SEM/BU/Exam3126" aria-label="Copy examination pass number" title="Copy examination pass number">
+                      <i class="bi bi-clipboard"></i>
+                    </button>
+                  </span>
+                  <span class="copy-feedback" aria-live="polite"></span>
+                </div>
+              </li>
+              <li>
+                <span class="icon-box"><i class="bi bi-envelope-fill"></i></span>
+                <div><small>Email</small>
+                  <a href="mailto:dieumerci00kikandi@gmail.com">dieumerci00kikandi@gmail.com</a></div>
+              </li>
+              <li>
+                <span class="icon-box"><i class="bi bi-telephone-fill"></i></span>
+                <div><small>Phone</small>
+                  <a href="tel:+250784547510">+250784547510</a></div>
+              </li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- C. WEBSITE LINKS -->
+    <div class="row g-4">
+
+      <!-- Card 1: Personal -->
+      <div class="col-12 col-md-6">
+        <div class="card exam-card h-100">
+          <div class="card-body">
+            <h2 class="card-title-custom">PERSONAL WEBSITE LINKS</h2>
+            <div class="d-grid gap-3">
+              <!-- REPLACE the href below with your real URL -->
+              <a class="link-btn" href="https://dieumerci00.github.io/port-folio1/" target="_blank" rel="noopener noreferrer">
+                <i class="bi bi-github"></i> GitHub Pages <i class="bi bi-box-arrow-up-right ms-auto"></i>
+              </a>
+              <a class="link-btn" href="https://effervescent-genie-68135f.netlify.app/"_blank" rel="noopener noreferrer">
+                <i class="bi bi-cloud-arrow-up-fill"></i> Netlify <i class="bi bi-box-arrow-up-right ms-auto"></i>
+              </a>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Card 2: Organizational (WWF) -->
+      <div class="col-12 col-md-6">
+        <div class="card exam-card h-100">
+          <div class="card-body">
+            <h2 class="card-title-custom">ORGANIZATIONAL WEBSITE LINKS</h2>
+            <div class="d-grid gap-3">
+              <!-- REPLACE the href below with your real URL -->
+              <a class="link-btn" href="https://dieumerci00.github.io/wwf/" target="_blank" rel="noopener noreferrer">
+                <i class="bi bi-github"></i> GitHub Pages <i class="bi bi-box-arrow-up-right ms-auto"></i>
+              </a>
+              <a class="link-btn" href="https://celadon-cranachan-eb1d91.netlify.app/" target="_blank" rel="noopener noreferrer">
+                <i class="bi bi-cloud-arrow-up-fill"></i> Netlify <i class="bi bi-box-arrow-up-right ms-auto"></i>
+              </a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </main>
+
+  <!-- D. FOOTER -->
+  <footer class="exam-footer text-center">
+    <div class="container">
+      Designed &amp; Developed by <strong>KIKANDI MUHOMBO DIEUMERCI</strong>
+    </div>
+  </footer>
+
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+  <script src="js/script.js"></script>
+</body>
+</html>
